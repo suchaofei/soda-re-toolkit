@@ -31,7 +31,8 @@ soda-re-toolkit/
 
 ## 快速开始
 交流群:870922919
-### 方式一：单文件 bat（推荐）
+### 方式一：单文件 bat（推荐）<img width="953" height="512" alt="image" src="https://github.com/user-attachments/assets/043266ba-3be5-4613-9d7d-7a669b3203fe" />
+
 
 双击 `汽水音乐一键部署.bat` → UAC 点「是」→ 看到 `部署完成 node=… asar=…` 即成功。
 
